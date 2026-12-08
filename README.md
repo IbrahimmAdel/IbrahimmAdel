@@ -2,7 +2,7 @@
 
 # Ibrahim Adel
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&lines=DevOps+%2F+Cloud+Engineer;Kubernetes+%7C+GitOps+%7C+DevSecOps;CKA+%26+CKAD+Certified+%7C+9+Cloud+Certifications;Building+reliable%2C+secure%2C+automated+platforms" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&lines=DevOps+%2F+Cloud+Engineer;Kubernetes+%7C+CI/CD+%7C+DevSecOps;CKA+%26+CKAD+Certified+%7C+7+Cloud+Certifications;Building+reliable%2C+secure%2C+automated+platforms" alt="Typing SVG" />
 
 <br>
 
